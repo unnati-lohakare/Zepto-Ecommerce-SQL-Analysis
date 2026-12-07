@@ -227,7 +227,7 @@ The project focuses on:
 
 **Unnati Lohakare**
 
-Aspiring Data Analyst interested in Excel, SQL, Power BI, Python, data analysis, and business insights.
+Data Analyst Fresher interested in Excel, SQL, Power BI, Python, data analysis, and business insights.
 
 ---
 
